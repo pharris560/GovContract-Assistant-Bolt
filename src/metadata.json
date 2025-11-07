@@ -1,0 +1,5 @@
+{
+  "name": "Gov Contract Assistant",
+  "description": "An application to search for government contract opportunities from highergov.com using your personal API key. It provides an intuitive interface to filter and view contract details.",
+  "requestFramePermissions": []
+}
